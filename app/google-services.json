@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "857665025416",
+    "project_id": "master-salud-cd183",
+    "storage_bucket": "master-salud-cd183.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857665025416:android:4770c657d712b4448d363d",
+        "android_client_info": {
+          "package_name": "com.example.conexionrealtimedatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3Clr4a1DF7itLhExQ4YgTchgvgyncXLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
